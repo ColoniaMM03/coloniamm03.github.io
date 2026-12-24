@@ -36,13 +36,16 @@ WhatsApp: https://wa.me/5561991098581
 - [Salão de beleza](https://coloniamm03.github.io/saloes-de-beleza/): Placa no caixa do salão: a cliente encosta o celular, guarda na agenda dela o dia de voltar, paga no Pix com o valor e avalia o salão no Google.
 - [Pet shop](https://coloniamm03.github.io/pet-shops/): Placa no balcão do pet shop: o tutor encosta o celular, guarda na agenda dele o próximo banho e a data da vacina, paga no Pix e avalia no Google.
 - [Ótica](https://coloniamm03.github.io/oticas/): Placa no balcão da ótica: o cliente encosta o celular, paga o sinal no Pix com o valor, guarda as regras da garantia e do ajuste e avalia no Google.
-- [Loja de ferragens](https://coloniamm03.github.io/materiais-de-construcao/): Placa no balcão e cartão para cada vendedor: o cliente encosta o celular e abre a página da loja, com as ofertas no WhatsApp, o Pix com o valor e o Google.
 
 ## Perguntas frequentes
 
+### Quais resultados a SyncTap entrega para a minha empresa?
+
+As avaliações no Google que a SyncTap ajuda você a conseguir são parte fundamental da divulgação do seu negócio em fontes de pesquisa como o Google e os modelos de IA. Além disso, a Synctree é feita para ajudar no dia a dia do atendimento e entregar, em um só link, tudo de que o seu cliente precisa. E o sistema ajuda você a controlar o atendimento da sua equipe, saber a performance individual de cada funcionário e acompanhar, com dados detalhados, o crescimento da sua empresa no Google.
+
 ### Como o cliente usa a placa?
 
-Ele encosta o celular na placa ou aponta a câmera para o QR code, e a sua página abre no navegador, sem baixar aplicativo.
+Ele encosta o celular na placa, e a sua página abre no navegador, sem baixar aplicativo. Celulares sem NFC usam o QR code.
 
 ### Em quanto tempo a placa chega?
 
@@ -52,17 +55,17 @@ Ela fica pronta em 7 dias úteis, contados do pagamento com a arte aprovada. Dep
 
 Você monta a placa aqui no site, com o seu logo: à mão ou com a ajuda da IA. Vê como ela fica e aprova antes de pagar. A equipe só ajusta o que a gráfica exige, sem mudar o desenho.
 
-### De que material é a placa?
+### De que material e de que tamanho é a placa?
 
-Acrílico, branco ou preto, com a sua marca. A placa sai em 10 x 15 cm ou em 15 x 15 cm, conforme o gabarito da arte.
+Acrílico, branco ou preto, com a sua marca, no tamanho padrão de 10 x 15 cm. Se você precisa de outro tamanho, fale com a gente no WhatsApp, que fazemos o orçamento.
 
 ### Posso mudar para onde a placa leva?
 
-Pode, quantas vezes quiser, sem custo. A placa continua a mesma.
+Pode, sempre que quiser, com a mensalidade de dados da Synctree, de R$ 19,90 por mês. Ela traz os dados completos da página e o direito de mudar a sua Synctree, inclusive para as promoções de Natal, Páscoa e Black Friday. A placa continua a mesma.
 
 ### E se a parte de aproximar parar de funcionar?
 
-A gente troca a etiqueta NFC, e o QR code da placa continua funcionando enquanto isso.
+O chip NFC tem garantia: a gente troca, e o QR code da placa continua funcionando enquanto isso.
 
 ### A placa só manda para o Google quem gostou?
 
@@ -70,7 +73,7 @@ Não. A placa leva qualquer cliente ao Google, sem perguntar a nota antes. É o 
 
 ### Como funciona a avaliação por atendente?
 
-O funcionário aproxima o próprio cartão no celular do cliente e abre a página dele. O cliente dá a nota ali, ela cai no seu painel com o nome de quem atendeu, e o Google abre em seguida para avaliar a empresa.
+O funcionário aproxima o próprio cartão no celular do cliente e abre a página dele. O cliente dá a nota ali, e o Google abre na hora para ele avaliar a empresa. Enquanto isso, você já recebe a nota com o nome de quem atendeu.
 
 ### O ponto pelo cartão vale como ponto oficial?
 
@@ -90,4 +93,4 @@ O que o seu cliente procura: catálogo ou cardápio com foto e preço, WhatsApp,
 
 ### A Synctree tem mensalidade?
 
-Não. A página de links é paga uma vez e o preço nunca muda. Só os dados completos, se você quiser o histórico inteiro, são mensais.
+Não. A página é paga uma vez e o preço nunca muda. A mensalidade de dados, de R$ 19,90, é opcional: ela traz o histórico completo dos números e o direito de mudar a página sempre que quiser.
