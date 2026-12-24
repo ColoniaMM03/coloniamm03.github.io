@@ -28,6 +28,7 @@ WhatsApp: https://wa.me/5561991098581
 ## Por tipo de negócio
 
 - [Restaurante](https://coloniamm03.github.io/restaurantes/): Placa de acrílico com a marca do restaurante: o cliente encosta o celular e abre a página do restaurante, com Google, cardápio, Instagram e Pix.
+- [Loja](https://coloniamm03.github.io/lojas/): Cada atendente com o próprio cartão: o cliente encosta o celular, dá a nota do atendimento e avalia a loja no Google. No caixa, a placa abre a página da loja.
 - [Barbearia](https://coloniamm03.github.io/barbearias/): Placa no balcão e cartão para cada barbeiro: o cliente encosta o celular e abre a página com a agenda, o Google, o Instagram e o Pix.
 - [Clínica de estética](https://coloniamm03.github.io/clinicas-de-estetica/): Placa na recepção da clínica: o paciente encosta o celular e abre a página com o agendamento, a senha do Wi-Fi, o Instagram e o Google.
 - [Loja automotiva](https://coloniamm03.github.io/lojas-automotivas/): Placa no balcão e cartão para cada vendedor: o cliente encosta o celular e leva a página da loja, com o estoque, o WhatsApp e o Google.
