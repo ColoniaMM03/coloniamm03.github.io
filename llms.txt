@@ -32,6 +32,7 @@ Instagram: https://www.instagram.com/sync.ai.digital/
 - [Loja](https://coloniamm03.github.io/lojas/): O cartão de cada atendente registra quem atendeu, com a hora, e quem confirma é o cliente. A nota e o Google vêm no mesmo toque, e o ponto também.
 - [Barbearia](https://coloniamm03.github.io/barbearias/): O cliente encosta o celular na placa e vê a fila de verdade: quem está na cadeira, quem espera e quem só ligou. No fim do corte, o cartão leva à nota e ao Google.
 - [Clínica de estética](https://coloniamm03.github.io/clinicas-de-estetica/): Na saída, o paciente leva a página do procedimento, que mostra o cuidado de cada dia. Na chegada, a placa avisa a recepção só com o primeiro nome.
+- [Oficina mecânica](https://coloniamm03.github.io/oficinas-mecanicas/): Um cartão numerado vai no retrovisor. O mecânico toca nele e muda a etapa, e o cliente vê no celular, sem ligar. O serviço a mais só anda com o sim dele.
 - [Loja automotiva](https://coloniamm03.github.io/lojas-automotivas/): Uma placa em cada carro: preço do anúncio, laudo e quilometragem, sem cadastro. O vendedor recebe qual carro chamou, e a entrega sai com o que ficou combinado.
 - [Academia](https://coloniamm03.github.io/academias/): O aluno novo toca na placa da entrada, e o professor vê quem ainda não falou com ninguém. No aparelho, a placa mostra como regular antes de chamar.
 - [Loja de roupa](https://coloniamm03.github.io/lojas-de-roupa/): A placa do provador pede outro tamanho sem abrir a cortina. Se não tem, a cliente entra na fila da peça, e a vendedora avisa quando chegar.
