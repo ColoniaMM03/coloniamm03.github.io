@@ -4,6 +4,7 @@
 
 Cidade: Brasília (DF), Brasil.
 WhatsApp: https://wa.me/5561991098581
+Instagram: https://www.instagram.com/sync.ai.digital/
 
 ## Produtos e preços
 
@@ -12,7 +13,7 @@ WhatsApp: https://wa.me/5561991098581
 - Placa com a Synctree: R$ 197.
 - Cartão NFC com o nome do atendente: R$ 89, e cai até R$ 60 cada a partir de 20 cartões.
 - Sistema de avaliação por atendente e ponto: a partir de 2 pessoas, por R$ 140 uma vez e R$ 21 por mês.
-- Placa e cartão: prontos em 7 dias úteis depois do pagamento e da arte aprovada. Depois vem a entrega. Frete grátis acima de R$ 300.
+- Placa e cartão: prontos em 7 dias úteis depois do pagamento e da arte aprovada. Depois vem a entrega. Frete grátis acima de R$ 300; abaixo disso, calculado pela transportadora com o CEP.
 
 ## Guias
 
@@ -27,15 +28,15 @@ WhatsApp: https://wa.me/5561991098581
 
 ## Por tipo de negócio
 
-- [Restaurante](https://coloniamm03.github.io/restaurantes/): A placa da mesa chama o garçom e pede a conta. Ele recebe no celular, com o número da mesa, e no fechamento o cartão dele leva à avaliação no Google.
-- [Loja](https://coloniamm03.github.io/lojas/): Cada atendente com o próprio cartão: no fim do atendimento, o cliente dá a nota e avalia a loja no Google. Em loja com setores, a placa do corredor chama a equipe.
-- [Barbearia](https://coloniamm03.github.io/barbearias/): Placa na espera e cartão para cada barbeiro: o cliente avisa que chegou, o barbeiro vê no celular, e no fim do corte o cartão leva à nota e ao Google.
-- [Clínica de estética](https://coloniamm03.github.io/clinicas-de-estetica/): Placa na recepção da clínica: o paciente avisa que chegou só com o primeiro nome, a recepção vê no celular, e na saída o retorno vai para a agenda dele.
-- [Loja automotiva](https://coloniamm03.github.io/lojas-automotivas/): Uma placa em cada carro do pátio: o cliente encosta o celular, vê a ficha e chama. O vendedor recebe no celular qual carro foi, e o cartão dele fecha com a nota.
-- [Academia](https://coloniamm03.github.io/academias/): Uma placa em cada aparelho: o aluno encosta o celular e chama o professor, que vê no celular qual aparelho foi. Na recepção, a placa marca a aula experimental.
-- [Loja de roupa](https://coloniamm03.github.io/lojas-de-roupa/): Uma placa em cada provador: a cliente encosta o celular e pede outro tamanho, e a vendedora recebe no celular. No fim, o cartão dela leva à nota e ao Google.
-- [Salão de beleza](https://coloniamm03.github.io/saloes-de-beleza/): Uma placa em cada bancada: a cliente encosta o celular e chama a profissional, pede um café ou a conta. No fim, o cartão da profissional leva à nota e ao Google.
-- [Pet shop](https://coloniamm03.github.io/pet-shops/): Placa na entrada do pet shop: o tutor encosta o celular e avisa que veio buscar, com o nome do pet. A equipe vê no celular, e na entrega o cartão leva à nota.
+- [Restaurante](https://coloniamm03.github.io/restaurantes/): A placa da mesa chama o garçom e diz o motivo. No fechamento, o cartão dele mostra para onde vão os 10%, recebe a nota e abre o Google do restaurante.
+- [Loja](https://coloniamm03.github.io/lojas/): O cartão de cada atendente registra quem atendeu, com a hora, e quem confirma é o cliente. A nota e o Google vêm no mesmo toque, e o ponto também.
+- [Barbearia](https://coloniamm03.github.io/barbearias/): O cliente encosta o celular na placa e vê a fila de verdade: quem está na cadeira, quem espera e quem só ligou. No fim do corte, o cartão leva à nota e ao Google.
+- [Clínica de estética](https://coloniamm03.github.io/clinicas-de-estetica/): Na saída, o paciente leva a página do procedimento, que mostra o cuidado de cada dia. Na chegada, a placa avisa a recepção só com o primeiro nome.
+- [Loja automotiva](https://coloniamm03.github.io/lojas-automotivas/): Uma placa em cada carro: preço do anúncio, laudo e quilometragem, sem cadastro. O vendedor recebe qual carro chamou, e a entrega sai com o que ficou combinado.
+- [Academia](https://coloniamm03.github.io/academias/): O aluno novo toca na placa da entrada, e o professor vê quem ainda não falou com ninguém. No aparelho, a placa mostra como regular antes de chamar.
+- [Loja de roupa](https://coloniamm03.github.io/lojas-de-roupa/): A placa do provador pede outro tamanho sem abrir a cortina. Se não tem, a cliente entra na fila da peça, e a vendedora avisa quando chegar.
+- [Salão de beleza](https://coloniamm03.github.io/saloes-de-beleza/): A placa da bancada marca o tempo que a profissional definiu, e a equipe inteira vê. No fim, o cartão dela pergunta se ficou como a cliente queria e leva ao Google.
+- [Pet shop](https://coloniamm03.github.io/pet-shops/): Na placa do balcão, o tutor escolhe o corte por foto e diz o que fazer se tiver nó. O tosador vê na tela, e na entrega o cartão leva à nota e ao Google.
 
 ## Perguntas frequentes
 
@@ -81,7 +82,7 @@ O funcionário aproxima o próprio cartão no celular do cliente e abre a págin
 
 ### Como eu pago?
 
-Por Pix ou cartão de crédito, em nome da Sync AI, a empresa da SyncTap. Você fecha o pedido aqui, ele chega à equipe pelo WhatsApp, e ela responde com o frete e com o Pix ou o link do cartão.
+Por Pix ou cartão de crédito, em nome da Sync AI, a empresa da SyncTap. Você fecha o pedido aqui, escolhe a entrega pelo CEP, e a equipe responde no WhatsApp com o Pix ou o link do cartão.
 
 ### Quem está por trás da SyncTap?
 
