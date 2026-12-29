@@ -1,6 +1,6 @@
 # SyncTap
 
-> A SyncTap é de Brasília e faz placa NFC de acrílico, cartão NFC para cada atendente, a Synctree, que é a página de links com catálogo e a cara da empresa, e o sistema que guarda a nota de cada funcionário e o ponto da equipe. Atende o Brasil todo.
+> A SyncTap é de Brasília e faz o cartão NFC de cada atendente, o Sistema que guarda a nota de cada funcionário, a placa NFC de acrílico e a Synctree, que é a página de links com catálogo e a cara da empresa. Atende o Brasil todo.
 
 Cidade: Brasília (DF), Brasil.
 WhatsApp: https://wa.me/5561991098581
@@ -8,50 +8,54 @@ Instagram: https://www.instagram.com/sync.ai.digital/
 
 ## Produtos e preços
 
-- Placa NFC de acrílico com a marca da empresa e QR code: R$ 129, e cai até R$ 90 cada a partir de 10 placas.
-- Synctree, a página de links da empresa com catálogo ou cardápio: R$ 127 uma vez. Para mudar a página depois, R$ 19,90 por mês.
-- Placa com a Synctree: R$ 197.
 - Cartão NFC com o nome do atendente: R$ 89, e cai até R$ 60 cada a partir de 20 cartões.
-- Sistema de avaliação por atendente e ponto: a partir de 2 pessoas, por R$ 140 uma vez e R$ 21 por mês.
-- Placa e cartão: prontos em 7 dias úteis depois do pagamento e da arte aprovada. Depois vem a entrega. Frete grátis acima de R$ 300; abaixo disso, calculado pela transportadora com o CEP.
+- Sistema de avaliação por atendente: a partir de 2 pessoas, por R$ 140 uma vez e R$ 21 por mês. Os cartões da equipe são cobrados à parte.
+- Placa NFC de acrílico com a marca da empresa e QR code: R$ 129, e cai até R$ 90 cada a partir de 10 placas.
+- Synctree, a página de links da empresa com catálogo ou cardápio: R$ 127 uma vez, sem mensalidade. Com Dados e mudanças na Synctree, mais R$ 19,90 por mês: quantas pessoas abriram, onde tocaram, e mudança na página quando precisar.
+- Placa com a Synctree: R$ 197.
+- Placa e cartão: prontos em 7 dias úteis, contados do pagamento e da arte aprovada. Depois vem a entrega. Frete grátis acima de R$ 300; abaixo disso, calculado pela transportadora com o CEP.
 
 ## Guias
 
-- [Placa NFC](https://coloniamm03.github.io/placa-nfc/): Placa NFC é uma placa de balcão com um chip dentro. O cliente encosta o celular nela e uma página abre no navegador, sem aplicativo: a avaliação no Google, o cardápio, o Instagram, o WhatsApp ou o Pix da sua empresa. Na SyncTap ela é de acrílico, com a sua marca e um QR code na frente, e custa R$ 129, ou R$ 197 com a página incluída.
-- [Placa de avaliação Google](https://coloniamm03.github.io/placa-de-avaliacao-google/): A placa de avaliação do Google fica no balcão e leva o cliente direto para a tela de avaliar a sua empresa, encostando o celular ou lendo o QR code. Você pode fazer a sua com o link que o próprio Google gera no Perfil da Empresa, ou comprar pronta, personalizada e testada. A regra do Google é uma: pedir a todo mundo, sem prêmio e sem escolher quem gostou.
-- [Como aumentar as avaliações no Google](https://coloniamm03.github.io/como-aumentar-avaliacoes-no-google/): Peça a todo cliente, na hora em que o atendimento termina, e deixe a tela de avaliar a um toque, com um link, um QR code ou uma placa NFC. Depois responda a todas, boas e ruins. Não compre avaliação, não dê brinde em troca e não peça só a quem gostou: o Google proíbe as três coisas e pode apagar as notas.
-- [Cartão NFC](https://coloniamm03.github.io/cartao-nfc/): Cartão NFC é um cartão do tamanho do de banco, com um chip que abre uma página quando encosta no celular. Na empresa, cada funcionário tem o seu: ele aproxima o cartão no celular do cliente e abre a página dele, para avaliar o atendimento, chamar no WhatsApp ou marcar horário. Na SyncTap custa R$ 89, e cai até R$ 60 conforme a quantidade.
-- [Página de links](https://coloniamm03.github.io/pagina-de-links/): Página de links é a página que o cliente abre no balcão, pela placa ou pelo cartão, para achar tudo num lugar: catálogo ou cardápio, WhatsApp, endereço, horário, Pix e avaliação no Google. A da SyncTap se chama Synctree e é desenhada para a sua empresa, com as suas fotos e cores. Custa R$ 127 uma vez. Para mudar a página depois, R$ 19,90 por mês.
-- [O que é NFC](https://coloniamm03.github.io/o-que-e-nfc/): NFC é a tecnologia que faz dois aparelhos conversarem quando ficam a poucos centímetros um do outro. É a mesma do pagamento por aproximação. Numa empresa, um chip NFC dentro de uma placa ou de um cartão abre uma página no celular do cliente só de encostar, sem aplicativo e sem câmera.
-- [Placa de Pix](https://coloniamm03.github.io/placa-pix/): A placa de Pix deixa a sua chave no balcão: o cliente encosta o celular ou lê o QR code, copia a chave e cola no aplicativo do banco. Na da SyncTap, a mesma placa também mostra o Instagram, o WhatsApp, o catálogo e a avaliação no Google. A placa de Pix sai por R$ 197, com a página que mostra a chave.
-- [Avaliação por atendente e ponto](https://coloniamm03.github.io/sistema-de-avaliacao-de-atendimento/): O sistema da SyncTap separa a avaliação por funcionário. Quem atendeu aproxima o próprio cartão no celular do cliente, abre a página dele, o cliente dá a nota e ela cai no seu painel com o nome da pessoa. Logo em seguida, o Google abre para o cliente avaliar a empresa, se quiser. O mesmo cartão registra a entrada e a saída da equipe.
+- [Placa NFC](https://coloniamm03.github.io/placa-nfc/): Placa NFC é uma placa de balcão com um chip: o cliente encosta o celular, e a página da sua empresa abre. Custa R$ 129.
+- [Placa de avaliação Google](https://coloniamm03.github.io/placa-de-avaliacao-google/): O cliente encosta o celular na placa ou lê o QR code, e a tela de avaliar a sua empresa no Google abre.
+- [Mais avaliações no Google](https://coloniamm03.github.io/como-aumentar-avaliacoes-no-google/): Peça a todo cliente quando o atendimento termina, com uma placa ou um cartão NFC que abre a tela de avaliar. Depois, responda a todas.
+- [Cartão NFC](https://coloniamm03.github.io/cartao-nfc/): Quem atende mostra o cartão, o cliente encosta o celular, e a página abre. Custa de R$ 89 a R$ 60 cada um, conforme a quantidade.
+- [Página de links](https://coloniamm03.github.io/pagina-de-links/): É a página que o cliente abre no balcão, pela placa ou pelo cartão: cardápio, WhatsApp, Pix, Wi-Fi e Google. Custa R$ 127, uma vez.
+- [O que é NFC](https://coloniamm03.github.io/o-que-e-nfc/): NFC é a tecnologia do pagamento por aproximação. Numa empresa, o cliente encosta o celular na placa ou no cartão, e a página abre.
+- [Placa de Pix](https://coloniamm03.github.io/placa-pix/): O cliente encosta o celular na placa, digita o valor, copia o código Pix e cola no aplicativo do banco. Custa R$ 197, uma vez, já com a página.
+- [Avaliação por atendente](https://coloniamm03.github.io/sistema-de-avaliacao-de-atendimento/): Quem atendeu mostra o cartão, e o cliente encosta o celular e dá a nota. Ela chega para você com o nome de quem atendeu, e o Google abre em seguida.
 
 ## Por tipo de negócio
 
-- [Restaurante](https://coloniamm03.github.io/restaurantes/): A placa da mesa chama o garçom e diz o motivo. No fechamento, o cartão dele mostra para onde vão os 10%, recebe a nota e abre o Google do restaurante.
-- [Loja](https://coloniamm03.github.io/lojas/): O cartão de cada atendente registra quem atendeu, com a hora, e quem confirma é o cliente. A nota e o Google vêm no mesmo toque, e o ponto também.
-- [Barbearia](https://coloniamm03.github.io/barbearias/): O cliente encosta o celular na placa e vê a fila de verdade: quem está na cadeira, quem espera e quem só ligou. No fim do corte, o cartão leva à nota e ao Google.
-- [Clínica de estética](https://coloniamm03.github.io/clinicas-de-estetica/): Na saída, o paciente leva a página do procedimento, que mostra o cuidado de cada dia. Na chegada, a placa avisa a recepção só com o primeiro nome.
-- [Oficina mecânica](https://coloniamm03.github.io/oficinas-mecanicas/): Um cartão numerado vai no retrovisor. O mecânico toca nele e muda a etapa, e o cliente vê no celular, sem ligar. O serviço a mais só anda com o sim dele.
-- [Loja automotiva](https://coloniamm03.github.io/lojas-automotivas/): Uma placa em cada carro: preço do anúncio, laudo e quilometragem, sem cadastro. O vendedor recebe qual carro chamou, e a entrega sai com o que ficou combinado.
-- [Academia](https://coloniamm03.github.io/academias/): O aluno novo toca na placa da entrada, e o professor vê quem ainda não falou com ninguém. No aparelho, a placa mostra como regular antes de chamar.
-- [Loja de roupa](https://coloniamm03.github.io/lojas-de-roupa/): A placa do provador pede outro tamanho sem abrir a cortina. Se não tem, a cliente entra na fila da peça, e a vendedora avisa quando chegar.
-- [Salão de beleza](https://coloniamm03.github.io/saloes-de-beleza/): A placa da bancada marca o tempo que a profissional definiu, e a equipe inteira vê. No fim, o cartão dela pergunta se ficou como a cliente queria e leva ao Google.
-- [Pet shop](https://coloniamm03.github.io/pet-shops/): Na placa do balcão, o tutor escolhe o corte por foto e diz o que fazer se tiver nó. O tosador vê na tela, e na entrega o cartão leva à nota e ao Google.
+- [Restaurante](https://coloniamm03.github.io/restaurantes/): O garçom mostra o cartão na hora da conta, o cliente dá a nota e avalia no Google. Pela placa da mesa, ele chama o garçom e pede mais uma rodada.
+- [Loja](https://coloniamm03.github.io/lojas/): O cliente que vai pensar recebe a foto e o preço no WhatsApp. Quem atendeu mostra o cartão, e o cliente dá a nota e avalia a loja no Google.
+- [Barbearia](https://coloniamm03.github.io/barbearias/): O cartão do barbeiro abre a nota do corte, a avaliação no Google e o Pix da caixinha. Você vê a nota de cada barbeiro.
+- [Clínica de estética](https://coloniamm03.github.io/clinicas-de-estetica/): Na saída, o paciente encosta o celular no cartão e leva os cuidados em casa. A dúvida e o pedido de orçamento chegam no WhatsApp da clínica.
+- [Oficina mecânica](https://coloniamm03.github.io/oficinas-mecanicas/): Na entrega da chave, o mecânico mostra o cartão, e o cliente dá a nota e avalia a oficina no Google. O pedido de orçamento chega com o carro e a foto.
+- [Loja de carros](https://coloniamm03.github.io/lojas-automotivas/): O cliente que vai pensar recebe as fotos e o preço do carro no WhatsApp, com o nome do vendedor. Na entrega da chave, ele dá a nota e avalia a loja.
+- [Academia](https://coloniamm03.github.io/academias/): Pela placa do aparelho, o aluno chama o professor, e a tela da recepção toca. Pela placa da entrada, quem veio conhecer pede a aula experimental.
+- [Loja de roupa](https://coloniamm03.github.io/lojas-de-roupa/): A cliente que vai pensar recebe a foto e o preço da peça no WhatsApp. Quem atendeu mostra o cartão, e ela dá a nota e avalia a loja no Google.
+- [Salão de beleza](https://coloniamm03.github.io/saloes-de-beleza/): A cliente encosta o celular no cartão da profissional e pede o próximo horário. Pela placa da bancada, ela pede mais um serviço enquanto a tinta age.
+- [Pet shop](https://coloniamm03.github.io/pet-shops/): Ao buscar o pet, o tutor encosta o celular no cartão e pede o próximo banho. Ao deixar, ele escolhe o corte da tosa pela placa do balcão.
 
 ## Perguntas frequentes
 
 ### Quais resultados a SyncTap entrega para a minha empresa?
 
-Três coisas. A placa deixa a avaliação no Google a um toque. A Synctree junta cardápio, WhatsApp e Pix numa página. O sistema mostra a nota de cada atendente.
+Três coisas. Com o cartão, o cliente dá a nota de quem atendeu e avalia a sua empresa no Google. Com o Sistema, você vê a nota de cada atendente. Com a placa e a Synctree, ele acha o cardápio, o WhatsApp e o Pix numa página só.
+
+### Como funciona a avaliação por atendente?
+
+O atendente mostra o cartão dele, e o cliente encosta o celular. A página do atendente abre, o cliente dá a nota, e o Google abre em seguida para ele avaliar a empresa, se quiser. Você recebe a nota com o nome de quem atendeu.
 
 ### Como o cliente usa a placa?
 
 Ele encosta o celular na placa, e a sua página abre no navegador, sem baixar aplicativo. Celulares sem NFC usam o QR code.
 
-### Em quanto tempo a placa chega?
+### Em quanto tempo o pedido fica pronto?
 
-Pronta em 7 dias úteis depois do pagamento e da arte aprovada. Depois vem a entrega.
+Em 7 dias úteis, contados do pagamento e da arte aprovada. Depois vem a entrega.
 
 ### Como a arte da placa é feita?
 
@@ -63,9 +67,9 @@ Acrílico, branco ou preto, com a sua marca, no tamanho padrão de 10 x 15 cm. S
 
 ### Posso mudar para onde a placa leva?
 
-Pode, sempre que quiser, com a mensalidade de dados da Synctree, que está em Preços. A placa continua a mesma.
+Pode. A troca entra em Dados e mudanças na Synctree, por R$ 19,90 por mês. A placa do balcão continua a mesma.
 
-### E se a parte de aproximar parar de funcionar?
+### E se o chip da placa parar de funcionar?
 
 O chip NFC tem garantia: a gente troca, e o QR code da placa continua funcionando enquanto isso.
 
@@ -73,21 +77,13 @@ O chip NFC tem garantia: a gente troca, e o QR code da placa continua funcionand
 
 Não. A placa leva qualquer cliente ao Google, sem perguntar a nota antes. É o que o Google pede, e é o que protege a sua ficha.
 
-### Como funciona a avaliação por atendente?
-
-O funcionário aproxima o próprio cartão no celular do cliente e abre a página dele. O cliente dá a nota ali, e o Google abre na hora para ele avaliar a empresa, se quiser. Você recebe a nota com o nome de quem atendeu.
-
-### O ponto pelo cartão vale como ponto oficial?
-
-É um controle interno da casa, para você saber quem entrou e quem saiu. Não substitui o registro de ponto oficial que a lei pede às empresas com mais de 20 funcionários.
-
 ### Como eu pago?
 
 Por Pix ou cartão de crédito, em nome da Sync AI, a empresa da SyncTap. Você fecha o pedido aqui, escolhe a entrega pelo CEP, e a equipe responde no WhatsApp com o Pix ou o link do cartão.
 
 ### Quem está por trás da SyncTap?
 
-A Sync AI, uma empresa de Brasília (SYNC AI LTDA, CNPJ 67.018.729/0001-66). As placas com nome de empresa estão em balcões de clientes nossos. As que dizem Sua Academia ou Seu Pet Shop são modelos.
+A Sync AI, uma empresa de Brasília (SYNC AI LTDA, CNPJ 67.018.729/0001-66). As placas com nome de empresa estão em balcões de clientes nossos. As que trazem “Seu” ou “Sua” no nome são modelos.
 
 ### O que vai dentro da Synctree?
 
@@ -95,4 +91,4 @@ O que o seu cliente procura: catálogo ou cardápio com foto e preço, WhatsApp,
 
 ### A Synctree tem mensalidade?
 
-A página é paga uma vez. Para mudar depois, ou ver o histórico completo, são R$ 19,90 por mês.
+Não. Você paga uma vez, e ela fica no ar. Se você quiser, contrate Dados e mudanças na Synctree, por R$ 19,90 por mês: você vê quantas pessoas abriram, onde tocaram, e pede mudança na página quando precisar.

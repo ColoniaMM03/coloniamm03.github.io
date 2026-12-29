@@ -1,1 +1,0 @@
-import{a as e}from"./envia-arte.Dc_70IoF.js";var t=document.querySelector(`[data-arte-pedido]`);t&&e(t);

@@ -1,0 +1,1 @@
+var e=/^(www\.)?synctap\.com\.br$|^synctap\.netlify\.app$/,t=t=>`${e.test(location.hostname)?`https://synctap-site-novo.netlify.app`:``}/.netlify/functions/${t}`;export{t};
